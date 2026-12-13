@@ -5,7 +5,6 @@
   "description": "Interactive accounts of Islamic history, beginning with the Battle of Badr",
   "scripts": {
     "build": "esbuild src/badr/valley.src.js --bundle --minify --outfile=docs/badr/valley.js",
-    "audio": "node scripts/sound.mjs",
     "test": "node --test scripts/check.test.mjs",
     "start": "python3 -m http.server 8080 --bind 127.0.0.1 --directory docs"
   },

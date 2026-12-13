@@ -21,12 +21,17 @@ test('the publishing folder contains only the intended static files and media', 
     if (/\.(m4a|mp3|mp4|aiff?|mov|ogg|wav)$/i.test(path)) media.push(relative(site,path).replaceAll('\\','/'));
     if (/\.(html|css|js)$/.test(path)) {
       const text = read(path);
-      assert.doesNotMatch(text,/file:\/\/|\/Users\/|film-score\.m4a|ambience\.m4a|data:audio\/[^;]+;base64,/i);
+      assert.doesNotMatch(text,/file:\/\/|\/Users\/|data:audio\/[^;]+;base64,/i);
       if (path.endsWith('.js')) new Script(text,{filename:path});
     }
   }
-  assert.deepEqual(media.sort(),['assets/athar-sound.m4a','assets/atlas-sound.m4a','assets/valley-fallback.mp4']);
+  assert.deepEqual(media.sort(),['assets/ambience.m4a','assets/film-score.m4a','assets/valley-fallback.mp4']);
   assert.ok(fs.existsSync('docs/.nojekyll'));
+});
+
+test('the film and atlas load their respective edited mixes', () => {
+  assert.match(source('index.html'), /<audio\b[^>]*data-src="assets\/film-score\.m4a"/);
+  assert.match(source('atlas.html'), /<audio\b[^>]*\ssrc="assets\/ambience\.m4a"/);
 });
 
 test('the film and atlas use relative URLs under the project path', () => {

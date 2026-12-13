@@ -14,8 +14,8 @@ dist/
 *.m4a
 *.mp4
 *.mov
-!docs/badr/assets/athar-sound.m4a
-!docs/badr/assets/atlas-sound.m4a
+!docs/badr/assets/film-score.m4a
+!docs/badr/assets/ambience.m4a
 !docs/badr/assets/valley-fallback.mp4
 Battle-of-Badr.html
 Badr-Atlas.html

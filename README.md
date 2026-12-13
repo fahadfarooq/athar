@@ -33,18 +33,16 @@ Open [the film](http://127.0.0.1:8080/), [the morning descent](http://127.0.0.1:
 - `docs/index.html` opens the first story and preserves scene links. Each story has a folder under `docs/`. Future stories can use their own paths alongside `badr/`.
 - `docs/badr/story.js` holds scene notes and sources. `passages.js` controls the captions, timings and movement. `film.js` handles playback and navigation.
 - `src/badr/` contains the Three.js scene, terrain, people, caravan and camera paths. The browser loads the compiled `docs/badr/valley.js`.
-- `scripts/sound.mjs` synthesizes the film and atlas soundscapes from noise and oscillators. The film has independent air, rain and effects controls.
+- The film uses `docs/badr/assets/film-score.m4a`. The mixer in `mix.js` uses the timings in `score.js` to control air, rain and effects independently. The atlas plays `docs/badr/assets/ambience.m4a`.
 - `docs/badr/assets/valley-fallback.mp4` is a silent 960 × 564 recording at 20 frames per second. Its label positions in `projections.js` refer to the 1280 × 752 master. Changes to the camera path or timing also require updating the recording and projected labels.
 
-To rebuild the 3D bundle, use Node.js 20 or newer with npm. FFmpeg is only needed to regenerate the two audio files.
+To rebuild the 3D bundle, use Node.js 20 or newer with npm.
 
 ```sh
 npm ci
 npm run build
 npm test
 ```
-
-Run `npm run audio` to recreate the soundscapes. The audio is generated entirely from the included script.
 
 ## GitHub Pages
 
@@ -58,6 +56,7 @@ For example, [Sahih Muslim 1779](https://sunnah.com/muslim:1779) recounts the co
 
 ## Credits
 
+- The film and atlas mixes include sound effects from [Epidemic Sound](https://www.epidemicsound.com/). Audio licensing is handled separately.
 - [Three.js](docs/badr/assets/three-LICENSE.txt) supplies the WebGL renderer.
 - [Amiri](docs/badr/assets/amiri-OFL.txt), [DM Sans](docs/badr/assets/dmsans-OFL.txt) and [EB Garamond](docs/badr/assets/ebgaramond-OFL.txt) include their SIL Open Font Licenses.
 - CC0 textures from Poly Haven include [Sand 01](https://polyhaven.com/a/sand_01), [Clay Plaster](https://polyhaven.com/a/clay_plaster) and [Wooden Planks](https://polyhaven.com/a/wooden_planks).
