@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#171511">
+  <meta name="description" content="Explore Islamic history through interactive stories, beginning with the Battle of Badr.">
+  <title>Athar · Islamic History in Motion</title>
+  <link rel="icon" href="badr/assets/rosette.svg" type="image/svg+xml">
+  <style>body{background:#171511;color:#fcf1df;font:1.3rem Georgia,serif;margin:12vh 8vw}a{color:#e4bf77}</style>
+  <script>
+    // Until there is a second story, take visitors straight to the film.
+    const story = new URL('badr/', location.href);
+    story.search = location.search;
+    story.hash = location.hash;
+    location.replace(story);
+  </script>
+</head>
+<body>
+  <main><h1>Athar</h1><a href="badr/">The Battle of Badr</a></main>
+</body>
+</html>

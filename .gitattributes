@@ -1,0 +1,12 @@
+* text=auto
+*.js text eol=lf
+*.mjs text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.m4a binary
+*.mp4 binary
+*.webp binary
+*.woff2 binary
+*.jpg binary
+docs/badr/valley.js linguist-generated=true
+docs/badr/projections.js linguist-generated=true
