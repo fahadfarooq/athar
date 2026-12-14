@@ -47,8 +47,8 @@ const sources = {
 };
 const chapters = [
   {
-    label:'Madinah',title:'News reaches Madinah',
-    summary:'A scout returned to Madinah with news of Abu Sufyan’s caravan. The Muslims had a chance to intercept it near the wells of Badr.',
+    label:'Madinah',title:'A scout returns to Madinah',
+    summary:'Busaisah brought news of Abu Sufyan’s caravan. On the way home from Syria, the caravan would pass near the wells of Badr, within reach of the Muslims in Madinah.',
     text:[
       'In Madinah in 624 CE, the Prophet Muhammad ﷺ sent Busaisah to find out about Abu Sufyan’s caravan. Anas ibn Malik recalls being at the Prophet’s home when the scout returned with news.',
       'The caravan was travelling south from Syria to Makkah. Southwest of Madinah, near the wells of Badr, the road from the city met the trade route. The Muslims hoped to reach the caravan there.',
@@ -56,8 +56,8 @@ const chapters = [
     ],refs:['arrival','tdv','caravan','two']
   },
   {
-    label:'Caravan',title:'The plan from Madinah',
-    summary:'The Prophet ﷺ set out to intercept the caravan with {n} companions, including the Ansar of Madinah and those who had migrated from Makkah.',
+    label:'Caravan',title:'The Muslims set out for Badr',
+    summary:'The Prophet ﷺ left to intercept the caravan with {n} companions, including the Ansar of Madinah and those who had migrated from Makkah.',
     text:[
       'Quraysh families in Makkah had invested in a large cargo travelling with a small escort. Ibn Ishaq’s account, preserved by Ibn Hisham, says the Muslims hoped to take those goods.',
       'Al-Hashr 59:8 recalls the loss of homes and property suffered by the emigrants. Intercepting the caravan could put economic pressure on Quraysh. The sources do not establish that the caravan carried the emigrants’ own belongings.',
@@ -65,19 +65,19 @@ const chapters = [
     ],refs:['participants','number','count','caravan','two','arrival','trade','convoy','tradecontext','exile','tdv']
   },
   {
-    label:'Warning',title:'How Abu Sufyan knew',
-    summary:'Travellers warned Abu Sufyan, who sent for help. At Badr, date stones in camel droppings told him riders from Madinah had been there. He turned towards the coast.',
+    label:'Warning',title:'Abu Sufyan sends for help',
+    summary:'Travellers warned Abu Sufyan that the Muslims were on the road. He sent a messenger to Makkah. At Badr, traces of scouts from Madinah prompted him to take the coastal road.',
     text:[
       'Ibn Ishaq relates that Abu Sufyan asked travellers for news as he approached the Hejaz. Some told him that the Prophet ﷺ had called his companions to intercept the caravan. Abu Sufyan sent Damdam ibn Amr al-Ghifari to ask Quraysh for help. Al-Tabari preserves this report in his commentary on Al-Anfal 8:7.',
       'Ibn Hisham preserves an account of Damdam calling out to Quraysh from his camel in Makkah. The short run to the camel, the gestures and the gathering in the street are imagined details. The crowd represents the response to the warning, before the army set out.',
       'Meanwhile, Abu Sufyan rode ahead to the wells of Badr. A local man named Majdi ibn Amr told him about two riders who had stopped by a nearby hill, drawn water and ridden off.',
-      'Ibn Kathir quotes Ibn Ishaq’s account of what happened next. Abu Sufyan broke apart some camel droppings where the riders had stopped and found date stones. He recognised the feed as that of Yathrib, another name for Madinah. The account identifies the riders as two Muslim scouts.',
+      'Ibn Kathir quotes Ibn Ishaq’s account of what happened next. Abu Sufyan broke apart some camel droppings where the riders had stopped and found date stones, the hard pits inside dates. He recognised the feed as that of Yathrib, another name for Madinah. The account identifies the riders as two Muslim scouts.',
       'Abu Sufyan hurried back to the caravan and led it towards the Red Sea, away from Badr. His second message told the Meccans their goods were safe. Would the army turn back?'
     ],refs:['travellers','call','scouts','caravanRoad','convoy','valley']
   },
   {
-    label:'Split',title:'Turn back or continue?',
-    summary:'With the caravan safe, some Meccans turned back. Abu Jahl pressed on to Badr with most of the force to demonstrate the power of Quraysh.',
+    label:'Split',title:'Quraysh split over the journey',
+    summary:'Once the caravan was safe, some Meccans turned home. Abu Jahl wanted the tribes to see the strength of Quraysh. Most of the army pressed on towards Badr.',
     text:[
       'Members of the Banu Zuhrah returned to Makkah. Other leaders, including Abu Jahl, wanted the surrounding tribes to see the strength of the Quraysh.',
       'The force that continued numbered about a thousand in the account recorded by Muslim. They moved towards Badr while the caravan passed farther west.',
@@ -85,8 +85,8 @@ const chapters = [
     ],refs:['tdv','convoy','history','count','leadership']
   },
   {
-    label:'Counsel', title:'A council on the road',
-    summary:'When word of an army reached the companions, the Prophet ﷺ asked whether they should continue. Sa‘d ibn Ubadah pledged the support of the Ansar.',
+    label:'Counsel', title:'The Muslims face a decision',
+    summary:'News of the Meccan army reached the companions. The Prophet ﷺ asked whether to continue. Sa‘d ibn Ubadah pledged the support of the Ansar.',
     text:[
       'The companions had expected to meet a caravan. Now an army was approaching, and the Prophet ﷺ asked whether they should continue. In Anas’s account, this consultation took place before the companions camped at Badr.',
       'Anas reports in Sahih Muslim that Abu Bakr and Umar spoke. Sa‘d ibn Ubadah then understood that the Prophet ﷺ wanted to hear from the people of Madinah too. He spoke up and pledged their support.',
@@ -94,8 +94,8 @@ const chapters = [
     ],refs:['consultation','support']
   },
   {
-    label:'Wells', title:'The water carrier at Badr',
-    summary:'A Quraysh water carrier knew nothing about the caravan. He said Abu Jahl and other Meccan leaders were nearby. The Prophet ﷺ told his companions the man was telling the truth.',
+    label:'Wells', title:'A water carrier confirms the news',
+    summary:'At the wells of Badr, a Quraysh water carrier knew nothing about the caravan. He did know that Abu Jahl and other Meccan leaders were nearby. The Prophet ﷺ confirmed the man was telling the truth.',
     text:[
       'Anas relates in Sahih Muslim that some companions questioned a Quraysh water carrier at Badr. He knew nothing of Abu Sufyan’s caravan but said Abu Jahl, Utbah, Shaybah and Umayyah ibn Khalaf were nearby.',
       'Some companions struck him when he named the leaders and stopped when he offered to tell them about Abu Sufyan. The Prophet ﷺ rebuked them for striking him when he told the truth. The men had heard that an army was coming. Now they knew it had reached the valley.',
@@ -105,8 +105,8 @@ const chapters = [
     ],refs:['consultation','ridge','arrival','valley','wells','tdv']
   },
   {
-    label:'Rain', title:'How the rain helped',
-    summary:'Rain packed the loose sand under the Muslims’ feet. Ibn Ishaq relates that the same rain made movement harder for Quraysh across the valley.',
+    label:'Rain', title:'Rain falls on both camps',
+    summary:'That night, rain packed the loose sand under the Muslims’ feet. Ibn Ishaq relates that the same rain made the ground harder for Quraysh to cross.',
     text:[
       'The Qur’an recalls how Allah gave the believers a sense of safety as they grew drowsy. He sent rain to purify them, ease their doubts, strengthen their hearts and steady their steps.',
       'What did that mean underfoot? Ibn Kathir quotes an account that Ibn Ishaq traced to Urwah ibn al-Zubayr. At the Muslim camp, the rain packed down the loose sand so the men could walk on it easily. At the Quraysh camp, the rain made the ground harder to cross.',
@@ -115,8 +115,8 @@ const chapters = [
     ],refs:['rain','footing','valley','descent','tdv']
   },
   {
-    label:'Angels',title:'A thousand angels',
-    summary:'The Prophet ﷺ prayed for help. The Qur’an recalls Allah’s answer with a promise of a thousand angels coming in succession.',
+    label:'Angels',title:'The Prophet ﷺ prays for help',
+    summary:'By morning the armies faced each other. The Prophet ﷺ prayed for help, and the Qur’an recalls Allah’s promise of a thousand angels coming in succession.',
     text:[
       'Umar relates that the Prophet ﷺ looked at the two groups, turned towards the qiblah and raised his hands in prayer. His cloak slipped from his shoulders. Abu Bakr put it back and reassured him.',
       'Al-Anfal 8:9–10 speaks of a thousand angels and of reassurance for the believers. It attributes victory to Allah. Sahih Muslim relates this passage directly to the Prophet’s prayer at Badr.',
@@ -125,8 +125,8 @@ const chapters = [
     ],refs:['prayer','peace','count','angels']
   },
   {
-    label:'Duels',title:'Six step forward',
-    summary:'Hamzah, Ali and Ubaydah faced Utbah, Shaybah and al-Walid. All three men from Makkah fell. Ubaydah was wounded and later attained martyrdom.',
+    label:'Duels',title:'Three men from each side step forward',
+    summary:'Hamzah, Ali and Ubaydah faced Utbah, Shaybah and al-Walid. All three men of Quraysh fell. Ubaydah was wounded and later attained martyrdom.',
     text:[
       'The traditional date of the encounter is 17 Ramadan in the second year after the Hijrah, in March 624 CE. Accounts describe individual contests before the wider fighting began.',
       'Hamzah, Ali and Ubaydah ibn al-Harith represented the Muslims. Opposite them were Utbah, his brother Shaybah and Utbah’s son al-Walid.',
@@ -134,8 +134,8 @@ const chapters = [
     ],refs:['duels','wounded','tdv','history','number','count','variants']
   },
   {
-    label:'Battle', title:'The lines meet',
-    summary:'The Quraysh advanced. The Muslims waited for the Prophet ﷺ to lead them forward. The two groups met, and the Quraysh line broke.',
+    label:'Battle', title:'The two armies meet',
+    summary:'After the duels, Quraysh advanced. The Muslims waited for the Prophet ﷺ to lead them forward. The armies met and the Quraysh line broke.',
     text:[
       'Anas describes the Prophet ﷺ asking his companions to wait for his lead. The Quraysh came forward, and the Muslims faced them together. The precise paths and timings shown on the map are illustrative.',
       'Accounts put the force from Makkah at around a thousand and the Muslims at a little over three hundred. The reports vary, but they agree on the difference in numbers.',
@@ -144,8 +144,8 @@ const chapters = [
     ],refs:['arrival','loss','victory','count','number','history']
   },
   {
-    label:'Retreat',title:'The Quraysh withdraw',
-    summary:'Abu Jahl and other Quraysh leaders had died. The surviving force withdrew towards Makkah as messengers carried news of victory to Madinah.',
+    label:'Retreat',title:'Quraysh withdraw towards Makkah',
+    summary:'Abu Jahl was among the Quraysh leaders killed. The surviving Meccan force withdrew while messengers carried news of the Muslim victory to Madinah.',
     text:[
       'According to traditional accounts, fourteen Muslims were martyred. Around seventy men of Quraysh were killed and another seventy were taken captive.',
       'The Prophet ﷺ consulted his companions about the captives. Many were released in return for a ransom, and some were released without payment.',
@@ -153,8 +153,8 @@ const chapters = [
     ],refs:['loss','victory','count','losses','tdv','history']
   },
   {
-    label:'Why?',title:'Why the Muslims won',
-    summary:'The Qur’an credits Allah’s help. The Ansar’s pledge strengthened unity, and rain gave the Muslims firm footing. Disagreement and the loss of leaders may have weakened Quraysh.',
+    label:'Why?',title:'How did the Muslims prevail?',
+    summary:'The Qur’an attributes the victory to Allah’s help. The Ansar kept their pledge and rain gave the Muslims firm footing. Disagreement and the loss of leaders may have weakened Quraysh.',
     text:[
       'How could a group of just over three hundred prevail against about a thousand? For Muslims the starting point is the Qur’an. Ali ‘Imran 3:123 names Badr and reminds believers of Allah’s help when they were few. Al-Anfal 8:9–10 describes the angels as reassurance and attributes victory to Allah.',
       'The accounts also describe a contrast in commitment. When the situation changed, the Prophet ﷺ heard from his companions. The Ansar pledged their support. Anas describes how the Muslims waited for their leader as the Quraysh approached.',

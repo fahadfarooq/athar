@@ -105,14 +105,14 @@ function armyComparison(){
 $('compare').onclick=armyComparison;
 $('decisions').onclick=()=>{
  const choices=[
-  ['Leaving Madinah','Ka‘b ibn Malik recalls an expedition to intercept a caravan. Those who stayed behind had no reason to expect a battle.','caravan',1],
-  ['Taking the coastal road','Travellers warned Abu Sufyan, and he sent for help. At Badr he recognised the camel feed used in Madinah. He turned the caravan towards the coast.','scouts',2],
-  ['Continuing after the caravan was safe','Some of the Meccans turned back. Abu Jahl wanted to demonstrate the power of Quraysh and pressed on to Badr.','tdv',3],
-  ['Listening to the Ansar','Would the people of Madinah support continuing the journey? Anas relates that the Prophet ﷺ sought their views. Sa‘d ibn Ubadah spoke up and pledged support.','consultation',4],
-  ['Believing the water carrier','The companions hoped for news of Abu Sufyan. The Prophet ﷺ challenged them for rejecting a truthful report that the leaders of Makkah were nearby.','consultation',5],
-  ['Reconsidering the campsite','In a historical report recorded by al-Bayhaqi, al-Hubab asked whether the choice of camp was open to discussion. The Prophet ﷺ accepted his suggestion to move nearer the water.','wells',5],
-  ['Waiting together','Anas reports that the Muslims arrived first and waited for the Prophet ﷺ to lead them forward as the Quraysh approached.','arrival',9],
-  ['Consulting about the captives','After the encounter the Prophet ﷺ asked Abu Bakr and Umar how to treat the captives. He accepted Abu Bakr’s proposal to release captives in return for ransom.','count',10]
+  ['The Muslims leave Madinah','Ka‘b ibn Malik recalls an expedition to intercept a caravan. Those who stayed behind had no reason to expect a battle.','caravan',1],
+  ['Abu Sufyan takes the coastal road','Travellers warned Abu Sufyan, and he sent for help. At Badr he recognised the camel feed used in Madinah. He turned the caravan towards the coast.','scouts',2],
+  ['Abu Jahl presses on to Badr','Some of the Meccans turned back. Abu Jahl wanted to demonstrate the power of Quraysh and pressed on to Badr.','tdv',3],
+  ['The Prophet ﷺ consults the Ansar','Would the people of Madinah support continuing the journey? Anas relates that the Prophet ﷺ sought their views. Sa‘d ibn Ubadah spoke up and pledged support.','consultation',4],
+  ['The water carrier tells the truth','The companions hoped for news of Abu Sufyan. The Prophet ﷺ challenged them for rejecting a truthful report that the leaders of Makkah were nearby.','consultation',5],
+  ['Al-Hubab suggests a different campsite','In a historical report recorded by al-Bayhaqi, al-Hubab asked whether the choice of camp was open to discussion. The Prophet ﷺ accepted his suggestion to move nearer the water.','wells',5],
+  ['The Muslims wait for the Prophet ﷺ','Anas reports that the Muslims arrived first and waited for the Prophet ﷺ to lead them forward as the Quraysh approached.','arrival',9],
+  ['The Prophet ﷺ consults his companions','After the encounter the Prophet ﷺ asked Abu Bakr and Umar how to treat the captives. He accepted Abu Bakr’s proposal to release captives in return for ransom.','count',10]
  ];
  openSheet('Battle of Badr','Key decisions','<p class="muted">Explore how the plans of both groups changed during the journey. The Qur’an attributes victory to Allah.</p>'+choices.map(([title,text,key,index],i)=>
   '<section class="choice"><h3>'+title+'</h3><p>'+text+'</p><div><a href="'+sources[key][2]+'" rel="noreferrer noopener" target="_blank">'+(key==='wells'?'Al-Bayhaqi, vol. 3, p. 35':sources[key][0])+' ↗</a><button data-jump="'+index+'">Chapter '+pad(index+1)+' →</button></div></section>'

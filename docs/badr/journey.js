@@ -83,7 +83,7 @@ function atlasAt(sec){
 const findings=[
  ['Victory came from Allah.','Qur’an 3:123',11],
  ['The Ansar pledged their support.','Counsel',4],
- ['Rain gave them firm footing.','Qur’an 8:11',6],
+ ['Rain firmed the sand for the Muslims.','Qur’an 8:11',6],
  ['Some Meccans turned back.','Dispute',3],
  ['Quraysh lost several leaders.','Battle',10]
 ];

@@ -1,36 +1,36 @@
 // A continuous journey. Each line gives its chapter, reading time, heading and narration.
 const passages=[
- [0,12,'A scout returned to Madinah.','Busaisah brought news to the Prophet ﷺ. Abu Sufyan was leading a Quraysh caravan home from Syria to Makkah.'],
- [0,12,'The roads met at Badr.','Near the wells of Badr, the road from Madinah joined the trade route from Syria. If the Muslims arrived in time, they could intercept the caravan.'],
- [1,12,'A rich cargo, a small escort.','Many Quraysh families had invested in the goods these camels carried. Only a few men guarded the caravan on its journey south.'],
- [1,14,'Why intercept the caravan?','Many Muslims forced out of Makkah had lost their homes and wealth. Seizing the cargo could put pressure on the Quraysh merchants who depended on this trade.'],
- [1,14,'They left without delay.','The Prophet ﷺ set out with {n} companions, including the Ansar of Madinah and those who had migrated from Makkah.'],
- [2,11,'Word reached Abu Sufyan.','As the caravan approached the Hejaz, Abu Sufyan questioned passing travellers. They told him the Muslims were setting out to intercept his caravan.'],
- [2,12,'A messenger hurried to Makkah.','Abu Sufyan sent Damdam ibn Amr to warn Quraysh that their caravan was in danger.'],
- [2,12,'Two riders had stopped at Badr.','Meanwhile, Abu Sufyan rode ahead to the wells. A local man, Majdi ibn Amr, told him two riders had stopped for water and ridden away.'],
- [2,13,'Date stones gave them away.','Abu Sufyan found date stones in the camels’ droppings. He knew people in Madinah fed these stones to camels. The two riders were Muslim scouts.'],
- [2,12,'The caravan turned towards the sea.','Abu Sufyan hurried back and led the caravan along the coast, bypassing Badr. Once safe, he sent word that the men from Makkah could turn back.'],
- [3,11,'Some turned back.','The men of Banu Zuhrah headed home. With their goods safe, what reason was there to go on?'],
- [3,12,'Abu Jahl wanted a show of strength.','He wanted the surrounding tribes to see the power of Quraysh. Most of the Meccan force continued north towards Badr.'],
- [4,12,'Should they go on?','The companions had set out expecting a caravan. Now they heard that an army was on the way. The Prophet ﷺ asked them what they thought they should do.'],
- [4,13,'The Ansar gave their answer.','Speaking for them, Sa‘d ibn Ubadah promised they would follow the Prophet ﷺ wherever he led.'],
- [5,12,'A water carrier at Badr.','At the wells, some companions caught a man fetching water for Quraysh. They asked where Abu Sufyan’s caravan was. He said he knew nothing about it.'],
- [5,14,'Quraysh were beyond the ridge.','He named Abu Jahl and other Meccan leaders. Some companions doubted him and struck him. The Prophet ﷺ rebuked them. The water carrier had told the truth.'],
- [5,12,'Where should they camp?','With the Meccan army so close, the choice of campsite mattered. Al-Bayhaqi relates that the Prophet ﷺ accepted al-Hubab’s advice to move closer to water.'],
- [6,11,'The rain gave the Muslims firm footing.','That night, rain packed down the loose sand so the men could walk more easily. They drank and washed, and Allah steadied their hearts.'],
- [6,12,'The same rain slowed Quraysh.','Beyond the ridge, the wet ground made each step harder.'],
- [7,12,'The Prophet ﷺ prayed for help.','Umar recalled that the Prophet ﷺ prayed so earnestly his cloak slipped from his shoulders. Abu Bakr placed it back and reassured him.'],
- [7,12,'A thousand angels, coming in succession.','Surah Al-Anfal describes Allah’s answer to that prayer. The promise brought reassurance to the believers. Light represents that assistance here.'],
- [8,13,'{n} facing 1,000.','Each marker represents one person. Drag the slider to line up the two groups at the same scale. You can compare the reported totals in the scene menu.'],
- [8,10,'Six stepped out of the ranks.','From the Muslim side came Hamzah, Ali and Ubaydah. Opposite them stood Utbah, Shaybah and al-Walid.'],
- [8,12,'Three Meccans fell.','When Ubaydah was badly wounded, Hamzah and Ali carried him back to the Muslim ranks. He later attained martyrdom.'],
- [9,10,'The Quraysh advanced.','Across the narrowing gap, the Muslims waited. Anas recalled that the Prophet ﷺ had asked them to wait for his lead.'],
- [9,10,'Then the Muslims moved together.','The gap closed. A party that had left Madinah expecting to intercept a caravan was now face to face with the army of Makkah.'],
- [9,12,'The Quraysh ranks broke apart.','Abu Jahl was among the Meccan leaders killed in the fighting. The falling banner marks the loss of leadership.'],
- [10,12,'The retreat began.','Most of the surviving Quraysh headed back towards Makkah. Others remained in the valley as captives.'],
- [10,14,'The cost of the encounter.','Fourteen Muslims were martyred. Reports record seventy Quraysh dead and seventy taken captive. The Prophet ﷺ consulted his companions about the captives.'],
- [11,15,'How did the smaller force prevail?','The Ansar kept their pledge. The Muslims arrived first, gained firm footing in the rain and held together. The Meccans had disagreed over continuing, then lost several of their leaders.'],
- [11,15,'Remembering Badr.','In Surah Ali ‘Imran, Allah reminds the believers of His help at Badr when they were few. The verse ends with a call to gratitude.']
+ [0,12,'A scout returned to Madinah.','Busaisah brought news to the Prophet ﷺ. Abu Sufyan was leading a Quraysh caravan south from Syria, bound for Makkah.'],
+ [0,12,'Two roads met at Badr.','Near the wells of Badr, the road from Madinah met the caravan route. If the Muslims reached the wells in time, they could intercept Abu Sufyan’s caravan.'],
+ [1,12,'A few men guarded a rich cargo.','The caravan carried goods belonging to many Quraysh families in Makkah. A great deal of their wealth depended on those camels reaching home.'],
+ [1,14,'Why intercept the caravan?','Many Muslims had lost their homes and wealth when they were forced out of Makkah. Taking the cargo could put pressure on the Quraysh merchants who relied on this trade.'],
+ [1,14,'The Muslims set out from Madinah.','With little time to spare, the Prophet ﷺ left for Badr with {n} companions, including the Ansar of Madinah and those who had migrated from Makkah.'],
+ [2,11,'Word reached Abu Sufyan.','As the caravan approached the Hejaz, Abu Sufyan questioned passing travellers. They warned him that the Muslims were setting out to intercept his caravan.'],
+ [2,12,'Abu Sufyan sent for help.','Damdam ibn Amr hurried to warn Quraysh in Makkah.'],
+ [2,12,'Two riders had stopped at Badr.','While Quraysh gathered in Makkah, Abu Sufyan rode ahead to Badr. Majdi ibn Amr, a local man, told him about two riders who had stopped for water.'],
+ [2,13,'Date stones pointed to Madinah.','Abu Sufyan found the hard pits of dates in the camels’ droppings. He recognised the feed used in Madinah. The two riders were Muslim scouts.'],
+ [2,12,'Abu Sufyan took the coastal road.','He led the caravan along the Red Sea, bypassing Badr. Once it was safe, he sent word that the Meccan army could turn back.'],
+ [3,11,'Some Meccans turned back.','The men of Banu Zuhrah had come to protect the caravan. With their goods safe, they headed home to Makkah.'],
+ [3,12,'Abu Jahl pressed on to Badr.','The Meccan leader wanted the surrounding tribes to see the strength of Quraysh. Most of the army continued north with him.'],
+ [4,12,'Should the Muslims continue to Badr?','The companions had set out expecting a caravan. When news of the Meccan army reached them, the Prophet ﷺ asked whether to go on.'],
+ [4,13,'The Ansar pledged their support.','After Abu Bakr and Umar had spoken, Sa‘d ibn Ubadah answered for the Ansar of Madinah. They would follow the Prophet ﷺ wherever he led.'],
+ [5,12,'The Muslims reached the wells first.','Some companions caught a man drawing water for Quraysh at Badr. They asked about Abu Sufyan’s caravan. The water carrier knew nothing about it.'],
+ [5,14,'Quraysh were beyond the ridge.','The water carrier said Abu Jahl and other Meccan leaders were nearby. Some companions doubted him and struck him. The Prophet ﷺ rebuked them for striking a man who had told the truth.'],
+ [5,12,'Where should the Muslims camp?','With the Meccan army so close, the choice of campsite mattered. Al-Bayhaqi relates that the Prophet ﷺ accepted al-Hubab’s advice to move closer to water.'],
+ [6,11,'Rain fell on the Muslim camp.','That night, the rain packed the loose sand, giving the Muslims firm footing. The men drank and washed, and Allah steadied their hearts.'],
+ [6,12,'The same rain slowed Quraysh.','Across the ridge, each step became harder.'],
+ [7,12,'The Prophet ﷺ prayed for help.','Umar recalled how earnestly the Prophet ﷺ prayed as the armies faced each other. When the Prophet’s cloak slipped off, Abu Bakr put it back and reassured him.'],
+ [7,12,'Allah promised a thousand angels.','Surah Al-Anfal recalls Allah’s answer to the Prophet’s prayer. The angels would come in succession. The promise brought comfort to the believers.'],
+ [8,13,'{n} Muslims faced a force of 1,000.','Across the valley stood the army of Makkah, more than three times the size of the Muslim force. Each figure represents one person.'],
+ [8,10,'Three men from each side stepped forward.','From the Muslim ranks came Hamzah, Ali and Ubaydah. From Quraysh came Utbah, his brother Shaybah and Utbah’s son al-Walid.'],
+ [8,12,'The three men of Quraysh fell.','Hamzah and Ali carried the badly wounded Ubaydah back to the Muslim ranks. Ubaydah later attained martyrdom.'],
+ [9,10,'The Quraysh army advanced.','After the duels, the Muslims held their ground. Anas recalled that the Prophet ﷺ had asked his companions to wait for his lead.'],
+ [9,10,'The Muslims moved forward together.','The armies met in the valley. What began as a journey to intercept a caravan had become a battle with Quraysh.'],
+ [9,12,'The Quraysh ranks broke apart.','As the fighting spread, Quraysh lost several leaders. Among them was Abu Jahl, who had urged the army to press on to Badr.'],
+ [10,12,'Quraysh retreated towards Makkah.','Most survivors of the army sent to protect the caravan headed home in defeat. Others remained in the valley as captives.'],
+ [10,14,'Fourteen Muslims were martyred.','Reports also record seventy Quraysh killed and seventy taken captive. The Prophet ﷺ consulted his companions about what to do with the captives.'],
+ [11,15,'How did the Muslims prevail at Badr?','The Ansar kept their pledge. The Muslims reached Badr first, gained firm footing in the rain and held together. Quraysh had disagreed over pressing on, then lost several leaders.'],
+ [11,15,'The Qur’an recalls the victory at Badr.','In Surah Ali ‘Imran, Allah reminds the believers of His help when they were few. The verse ends with a call to gratitude.']
 ];
 // In step mode hold a composed frame, before the transition to the next passage begins.
 const holds=[.81,1.88,2.85,3.82,4.87,5.8,6.86,7.8,8.86,9.95,10.79,11.67,12.77,13.66,14.68,15.69,16.81,17.78,18.94,19.84,20.8,21.78,22.9,23.77,24.94,25.94,26.85,27.87,28.86,29.85,30.99];
@@ -46,7 +46,7 @@ function chartClock(v){return v<5?v:v<9?5:v-3}
 const periods=[
  ['624 CE','Madinah · 2 AH'],['624 CE','The wells of Badr'],['624 CE','The caravan from Syria'],['624 CE','Quraysh trade'],['Ramadan','The road from Madinah'],
  ['Ramadan','On the caravan road'],['Ramadan','A call to Makkah'],['Badr','At the wells'],['Badr','Where the camels rested'],['Ramadan','The coastal road'],['Ramadan','The road divides'],['2 AH','North towards Badr'],
- ['2 AH','On the road to Badr'],['2 AH','On the road to Badr'],['Badr','The wells'],['Badr','At the wells'],['Badr','Choosing a campsite'],['Night','The Muslim camp'],['Night','The Quraysh camp'],
+ ['2 AH','The Muslim council'],['2 AH','The Muslim council'],['Badr','The wells'],['Badr','At the wells'],['Badr','Choosing a campsite'],['Night','The Muslim camp'],['Night','The Quraysh camp'],
  ['17 Ramadan','A prayer for help'],['17 Ramadan','Al-Anfal · 8:9–10'],['Badr','The reported numbers'],['Badr','The opening encounter'],['Badr','The opening encounter'],
  ['Badr','The advance'],['Badr','The encounter'],['Badr','The loss of leaders'],['Badr','The withdrawal'],['Badr','After the battle'],['2 AH','The victory'],['Badr','Ali ‘Imran · 3:123']
 ];
@@ -54,9 +54,9 @@ const first=chapters.map((_,i)=>passages.findIndex(p=>p[0]===i));
 const comparisonKey=first[8],battleStart=first[9],withdrawal=first[10];
 const discoveryKey=first[2]+3,coastKey=first[3]-1;
 const messengerKey=first[2]+1;
-const gatheringCaption=['Quraysh gathered in Makkah.','Damdam called out from his camel. Men from across the clans rushed to protect their goods.'];
+const gatheringCaption=['Quraysh gathered in Makkah.','Damdam called out from his camel. The clans rallied to protect their caravan.'];
 const testimonyKey=first[5]+1,dawnKey=first[6]+1;
-const dawnCaption=['Quraysh came over the ridge.','That morning, the Prophet ﷺ saw the Meccans descending from al-‘Aqanqal into the valley of Badr.'];
+const dawnCaption=['Quraysh came over the ridge.','At dawn, the Prophet ﷺ saw the Meccans descend from al-‘Aqanqal into the valley.'];
 // Each change of viewpoint is tied to story time, including on replay and manual seeks.
 const acrossAt=testimonyKey+.46,daybreakAt=dawnKey+.4;
 const shotChanges=[
