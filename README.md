@@ -1,5 +1,7 @@
 # Athar · Islamic History in Motion
 
+**[Play the Battle of Badr on GitHub Pages](https://fahadfarooq.github.io/athar/badr/)** · [Open the interactive atlas](https://fahadfarooq.github.io/athar/badr/atlas.html)
+
 Athar tells stories from Islamic history through interactive scenes, animated maps and notes linked to the historical accounts. The first story follows the road to Badr in 2 AH (624 CE).
 
 ![The morning at Badr, with figures descending the ridge and an interactive timeline below](media/badr.jpg)
@@ -46,7 +48,7 @@ npm test
 
 ## GitHub Pages
 
-The static publishing folder is `docs/`. For a public project on [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site), choose **Settings → Pages → Deploy from a branch**, then select **main** and **/docs**. The built files are committed, so Pages can serve them directly. A repository named `athar` uses the default project address `https://<owner>.github.io/athar/`.
+[Athar is live on GitHub Pages](https://fahadfarooq.github.io/athar/). GitHub Pages serves the `docs/` folder from the `main` branch. To use the same setup in a fork, open **Settings → Pages → Deploy from a branch** and select **main** and **/docs**.
 
 ## Historical scope
 
@@ -56,7 +58,6 @@ For example, [Sahih Muslim 1779](https://sunnah.com/muslim:1779) recounts the co
 
 ## Credits
 
-- The film and atlas mixes include sound effects from [Epidemic Sound](https://www.epidemicsound.com/). Audio licensing is handled separately.
 - [Three.js](docs/badr/assets/three-LICENSE.txt) supplies the WebGL renderer.
 - [Amiri](docs/badr/assets/amiri-OFL.txt), [DM Sans](docs/badr/assets/dmsans-OFL.txt) and [EB Garamond](docs/badr/assets/ebgaramond-OFL.txt) include their SIL Open Font Licenses.
 - CC0 textures from Poly Haven include [Sand 01](https://polyhaven.com/a/sand_01), [Clay Plaster](https://polyhaven.com/a/clay_plaster) and [Wooden Planks](https://polyhaven.com/a/wooden_planks).
